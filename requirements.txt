@@ -1,0 +1,4 @@
+numpy>=1.26
+anthropic>=2.0
+# optional fuer echte Embeddings (EMBEDDER=st), ca. 1-2 GB Download:
+# sentence-transformers>=3.0

@@ -1,0 +1,14 @@
+[
+  {"question": "Wie hoch ist die Kaution?", "expected_source": "mietvertrag_auszug.md", "expected_keywords": ["2.106"]},
+  {"question": "Wie hoch ist die aktuelle Kaltmiete pro Quadratmeter?", "expected_source": "expose_leipzig_gohlis.md", "expected_keywords": ["9"]},
+  {"question": "Wann war die letzte Mieterhöhung und um wie viel?", "expected_source": "mietvertrag_auszug.md", "expected_keywords": ["2024", "702"]},
+  {"question": "Gibt es eine Staffelmiete oder Indexmiete?", "expected_source": "mietvertrag_auszug.md", "expected_keywords": ["keine"]},
+  {"question": "Welche Energieeffizienzklasse hat das Gebäude?", "expected_source": "expose_leipzig_gohlis.md", "expected_keywords": ["D"]},
+  {"question": "Muss mit einer Sonderumlage für die Fassade gerechnet werden?", "expected_source": "expose_leipzig_gohlis.md", "expected_keywords": ["Rücklage"]},
+  {"question": "Wie hoch ist die Nachzahlung aus der Nebenkostenabrechnung 2025?", "expected_source": "nebenkostenabrechnung_2025.md", "expected_keywords": ["44"]},
+  {"question": "Bis wann muss die Betriebskostenabrechnung beim Mieter sein?", "expected_source": "nebenkostenabrechnung_2025.md", "expected_keywords": ["31.12.2026"]},
+  {"question": "Wie viel kostet die Grundsteuer im Jahr für die Wohnung?", "expected_source": "nebenkostenabrechnung_2025.md", "expected_keywords": ["214"]},
+  {"question": "Wie hoch ist die monatliche Kreditrate?", "expected_source": "finanzierungsangebot.md", "expected_keywords": ["1.035"]},
+  {"question": "Wie viel darf ich pro Jahr kostenlos sondertilgen?", "expected_source": "finanzierungsangebot.md", "expected_keywords": ["11.000"]},
+  {"question": "Wie lange ist der Zins festgeschrieben?", "expected_source": "finanzierungsangebot.md", "expected_keywords": ["15"]}
+]
